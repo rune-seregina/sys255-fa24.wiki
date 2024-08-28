@@ -8,3 +8,7 @@
 * using PfSense: assign correct interfaces to WAN and Lan (ex. em0 and em1) in "Assign Interfaces" menu
 * cross-reference MAC addresses for assurance
 * set interface IP addresses (default gateway for WAN and LAN address for LAN)
+
+**Troubleshooting**
+* At first, the firewall could not ping champlain.edu. To fix this, I changed the firewall name in pfsense to fw01-rune rather than fw1-rune for consistency.
+* At first, powershell could not ping google.com. I tested, and both the default gateway and the upstream address were reachable, so I realized the workstation was not connected to the internet despite the pfsense configurations being correct.
