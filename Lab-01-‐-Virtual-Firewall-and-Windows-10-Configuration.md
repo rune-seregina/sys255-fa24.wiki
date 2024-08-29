@@ -11,10 +11,10 @@ In this lab, I set up the fw01 VM as well as the wks01 VM, by including the prop
 ***
 
 **IP Assignments:**
-* WAN IP (synonymous with fw interface 1/em0): 10.0.17.112
-* LAN IP (synonymous with fw interface 2/em1): 10.0.5.2
-* WS IP: 10.0.5.100
-* WS Default gateway: 10.0.5.2
+* WAN IP (synonymous with fw interface 1/em0): 10.0.17.112/24
+* LAN IP (synonymous with fw interface 2/em1): 10.0.5.2/24
+* WS IP: 10.0.5.100/24
+* WS Default gateway: 10.0.5.2/24
 
 ***
 
