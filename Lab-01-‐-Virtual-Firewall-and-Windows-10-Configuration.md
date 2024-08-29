@@ -11,4 +11,4 @@
 
 **Troubleshooting**
 * At first, the firewall could not ping champlain.edu. To fix this, I changed the firewall name in pfsense to fw01-rune rather than fw1-rune for consistency.
-* At first, powershell could not ping google.com. I tested, and both the default gateway and the upstream address were reachable, so I realized the workstation was not connected to the internet despite the pfsense configurations being correct.
+* At first, powershell could not ping google.com. I tested, and both the default gateway and the upstream address were reachable, so I realized the workstation was not connected to the internet despite the pfsense configurations being correct. I ended up having to restart both VMs from scratch to fix the issue.
