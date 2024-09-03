@@ -23,7 +23,9 @@ In this lab,
 
 **Server Manager/Adding ADDS**
 * manage> add roles and features > active directory domain services > restart destination server
+* ADDS Configuration wizard > Add a new forest . rune.local 
 
+**Important: DOMAIN admins with credentials in the Active Directory have power over everything in an AD domain. LOCAL admins with credentials stored locally in Windows OS have power over everything in a single OS.
 ***
 
 **Troubleshooting**
