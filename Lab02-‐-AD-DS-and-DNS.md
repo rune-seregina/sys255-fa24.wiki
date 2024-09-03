@@ -25,11 +25,30 @@ In this lab,
 * manage> add roles and features > active directory domain services > restart destination server
 * ADDS Configuration wizard > Add a new forest . rune.local 
 
-**Important: DOMAIN admins with credentials in the Active Directory have power over everything in an AD domain. LOCAL admins with credentials stored locally in Windows OS have power over everything in a single OS.
+**Important: DOMAIN admins with credentials in the Active Directory have power over everything in an AD domain. LOCAL admins with credentials stored locally in Windows OS have power over everything in a single OS.** <br></br>
+
+**Server Manager/Adding a DNS Record**
+* Server Manager > Tools > DNS 
+* find name.local under Admin server > Forward Lookup zones
+* * New host (A or AAAA) > add in name (eg. fw01-rune) and IP address > Create associated PTR record
+* Reverse Lookup Zone > New Zone > 10.0.5.x
+
+**Update PTR Records**
+* back in rune.local, folder under Forward Lookup Zones uncheck and apply "Create associated PTR record", then re-check it and apply (for all DNS records)
+* Refresh the created Reverse Lookup zone using this icon 
+![image](https://github.com/user-attachments/assets/21d23575-0b89-44c9-9ad7-b9dd64682467)
+
+**WKS-01 Setup**
+* change DNS to ad01s address: 10.0.5.5 and run some tests
+* * ping fw01-rune (N)
+* * nslookup 10.0.5.2 (should show ad01-rune.rune.local and its address along with fw01-rune.rune.local and its address)
+* * ping fw01-rune.rune.local (Y)
+* * ping rune.local (Y)
+* in the same place that the WS name is changed, change the WS domain to "rune" in order to be prompted for an admin pw to add the computer to the domain and ta-da!
 ***
 
 **Troubleshooting**
-* x
+* no troubleshooting here :-)
 
 ***
 
