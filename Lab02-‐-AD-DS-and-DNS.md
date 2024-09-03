@@ -21,8 +21,8 @@ In this lab,
 
 ***
 
-**x:**
-* x
+**Server Manager/Adding ADDS**
+* manage> add roles and features > active directory domain services > restart destination server
 
 ***
 
