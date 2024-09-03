@@ -1,5 +1,5 @@
 **Objective**
-In this lab, 
+In this lab, I set up an Active Directory and a DNS for my 10.0.5.0/24 network. Using a local administrator account, I used the Server Manager application to configure my changes. After adding the Active Directory Domain Services (ADDS) feature, I was able to create a domain administrator account for my environment as well as a user account. Then, I manually created a DNS record for my firewall using DNS manager. I made sure this was set up both in Forward DNS Lookup and Reverse DNS Lookup. After adding my workstation to my domain, I was able to log in using my created user account and test my DNS configurations.
 
 ***
 
@@ -53,4 +53,4 @@ In this lab,
 ***
 
 **Reflection** <br></br>
-I 
+I was able to go through this lab without much confusion as I made sure to double-check my work every step of the way. The architecture of the environment is still quite new to me and I don't yet have a firm grasp on it yet (eg. local vs domain admins, local accounts, etc). Overall it was useful for me to learn the basics of Active Directory and Server Manager to be able to use these tools again in the future. 
