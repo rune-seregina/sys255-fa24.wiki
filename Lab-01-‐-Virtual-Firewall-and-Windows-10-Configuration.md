@@ -1,4 +1,4 @@
-**Objective**
+**Objective** <br></br>
 In this lab, I set up the fw01 VM as well as the wks01 VM, by including the proper wiring, assigning IP addresses, and ensuring connectivity. I used Pfsense and the Windows OS and Powershell to achieve my objectives.
 ***
 **Vocab**
