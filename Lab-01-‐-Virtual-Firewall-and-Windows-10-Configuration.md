@@ -1,6 +1,11 @@
 **Objective**
 In this lab, I set up the fw01 VM as well as the wks01 VM, by including the proper wiring, assigning IP addresses, and ensuring connectivity. I used Pfsense and the Windows OS and Powershell to achieve my objectives.
 
+**Vocab**
+* firewalls: provide routing between a network and upstream gateway. ex. protection/rules
+* upstream gateway: refers to the direction of network traffic, in terms of where requests get forwarded to to connect to another network segment
+* GUI: graphical user interface (subset of UI)
+* PPP: point-to-point protocol, a DL layer communication protocol for 2 routers
 ***
 
 **Resources used:**
@@ -11,7 +16,7 @@ In this lab, I set up the fw01 VM as well as the wks01 VM, by including the prop
 ***
 
 **IP Assignments:**
-* WAN IP (synonymous with fw interface 1/em0): 10.0.17.112/24
+* WAN IP (synonymous with fw interface 1/em0): 10.0.17.112/24 (upward gateway: 10.0.17.2)
 * LAN IP (synonymous with fw interface 2/em1): 10.0.5.2/24
 * WS IP: 10.0.5.100/24
 * WS Default gateway: 10.0.5.2/24
