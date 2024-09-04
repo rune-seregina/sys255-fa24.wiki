@@ -1,8 +1,20 @@
-**Objective**
+**Objective** <br></br>
 In this lab, I set up an Active Directory and a DNS for my 10.0.5.0/24 network. Using a local administrator account, I used the Server Manager application to configure my changes. After adding the Active Directory Domain Services (ADDS) feature, I was able to create a domain administrator account for my environment as well as a user account. Then, I manually created a DNS record for my firewall using DNS manager. I made sure this was set up both in Forward DNS Lookup and Reverse DNS Lookup. After adding my workstation to my domain, I was able to log in using my created user account and test my DNS configurations.
+***
+**Vocab:**
+* ADDS: Active Directory Domain Services, platform for managing users, computers, and other admin management
+* DOMAIN admin: have credentials in the Active Directory, have power over everything in an AD domain
+* LOCAL admin: have credentials stored locally in Windows OS, have power over everything in a single OS
+* domain controller: server in charge of managing a Windows domain, such as network and identity security (authentication & verification)
+* forest: an encapsulation of domains that do not share certain commonalities
+* forward lookup zone: maps domain names to ip addresses
+* reverse lookup zone: maps ip addresses to domain names
+* a record: ipv4 address record- links domain names to ipv4 addresses
+* aaaa record: ipv6 address record- links domain names to ipv6 addresses
+* ptr record: DNS pointer record, provides a domain name associated wuth an ip address
+
 
 ***
-
 **Resources used:**
 * cyber.local architecture: basic routed network: <br></br>
 ![image](https://github.com/user-attachments/assets/132438ac-d50c-4038-947d-39930034ccac) <br></br>
