@@ -1,6 +1,6 @@
 **Objective**
 In this lab, I set up the fw01 VM as well as the wks01 VM, by including the proper wiring, assigning IP addresses, and ensuring connectivity. I used Pfsense and the Windows OS and Powershell to achieve my objectives.
-
+***
 **Vocab**
 * firewalls: provide routing between a network and upstream gateway. ex. protection/rules
 * upstream gateway: refers to the direction of network traffic, in terms of where requests get forwarded to to connect to another network segment
