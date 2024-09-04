@@ -26,8 +26,9 @@ In this lab, I set up an Active Directory and a DNS for my 10.0.5.0/24 network. 
 **IP Assignments:**
 * WAN IP (synonymous with fw interface 1/em0): 10.0.17.112/24
 * LAN IP (synonymous with fw interface 2/em1): 10.0.5.2/24
-* ws-01 IP: 10.0.5.100/24
-* ws-01 default gateway/dns: 10.0.5.5/24
+* wkd-01 IP: 10.0.5.100/24
+* wks-01 default gateway: 10.0.5.2/24
+* wks-01 dns: 10.0.5.5/24
 * ad-01 ip: 10.0.5.5/24
 * ad-01 default gateway/dns: 
 
