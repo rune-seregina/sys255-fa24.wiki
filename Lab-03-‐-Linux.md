@@ -22,7 +22,7 @@ In this lab, I configured a RockyOS account on my network. After this, I practic
 * dhcp01-rune ip: 10.0.5.3
 * dhcp01-rune gateway:
 ***
-**Using nmtui**
+### **Using nmtui**
 * "nmtui"
 * select interface
 * IPv4 configuration > Manual > Show > Add > enter IP address as x.x.x.x/xx
