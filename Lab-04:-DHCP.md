@@ -11,7 +11,7 @@ In this lab,
 **IP Assignments:**
 * WAN IP (synonymous with fw interface 1/em0): 10.0.17.112/24
 * LAN IP (synonymous with fw interface 2/em1): 10.0.5.2/24
-* wks01-rune IP: 10.0.5.100/24
+* wks01-rune IP: 10.0.5.100/24 (or as assigned by DHCP)
 * wks01/ads01/dhcp01 default gateway: 10.0.5.2/24
 * dns: 10.0.5.5/24
 * ad01-rune ip: 10.0.5.5/24
