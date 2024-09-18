@@ -1,8 +1,12 @@
 **Objective** <br></br>
-In this lab, 
+In this lab, I configured a DHCP server on my network, and tested configuration and connectivity by using DHCP on my workstation and tracking the exchange using Wireshark.
 ***
 **Vocab:**
-* x
+* DHCP Release: not one of the main 4 functions of DHCP, it is a message sent by the client to the DHCP server to request the release of an IP address that was configured by the DHCP server
+* DHCP Discover: this is a broadcast message sent by a client that has not yet been configured by DHCP in order to discover the location (MAC address) of the DHCP server.
+* DHCP Offer: After receiving the DHCP Discover message from the client, the DHCP server will broadcast a DHCP offer (must be a broadcast since the client does not yet have an IP address), which contains information on what IP address is available for allocation and other network information.
+* DHCP Request: A DHCP Request is a message from the client that requests the available IP address for itself. This is sent as a broadcast to inform all DHCP servers on a network.
+* DHCP ACK: The DHCP server sends an acknowledgement to the new address of the client
 ***
 **Resources used:**
 * cyber.local architecture: basic routed network: <br></br>
@@ -22,6 +26,8 @@ In this lab,
 * wks01: rune.seregina-admrune
 * ad01: rune\administrator
 * dhcp01: rune@dhcp01
+***
+**Further DHCP Research**
 ***
 **Troubleshooting**
 * At first, DHCP was giving me "DHCP failed with exit code 1" errors when trying to start DHCPD. To fix this, I ended up stopping and restarting DHCPD which showed me where the error was when I ran the journalctl -xe command, where it pointed me to a missing semicolon in my config file. When I fixed this, the problem was resolved.
