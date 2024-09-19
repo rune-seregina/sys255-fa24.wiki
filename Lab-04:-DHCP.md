@@ -27,8 +27,18 @@ In this lab, I configured a DHCP server on my network, and tested configuration 
 * ad01: rune\administrator
 * dhcp01: rune@dhcp01
 ***
-**Further DHCP Research**
+**Configuring DHCP**
+* install dhcp services
+* config file:
+* ![image](https://github.com/user-attachments/assets/96d4dc9f-5087-4936-9459-3237e61dfd63)
+* start and check dhcp services (systemctl start dhcpd, systemctl status dhcpd)
+* enable service to start on boot (systemctl enable httpd)
+* configure firewall to allow dhcp: firewall-cmd --add-service=dhcp --permanent
+* restart firewall (firewall-cmd --reload)
 ***
+**Further DHCP Research**
+*** 
+
 **Troubleshooting**
 * At first, DHCP was giving me "DHCP failed with exit code 1" errors when trying to start DHCPD. To fix this, I ended up stopping and restarting DHCPD which showed me where the error was when I ran the journalctl -xe command, where it pointed me to a missing semicolon in my config file. When I fixed this, the problem was resolved.
 * When changing WKS-01 over to automatic IP configuration, DHCP was not yet enabled. To fix this, I checked the "firewall-cmd --list-all" command to see that DHCP was not properly added to the services. I realized that the first time I reloaded the firewall I used "firewall-cmd --restart" instead of the correct syntax, "firewall-cmd --reload".
