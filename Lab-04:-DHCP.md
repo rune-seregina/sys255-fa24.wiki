@@ -37,6 +37,21 @@ In this lab, I configured a DHCP server on my network, and tested configuration 
 * restart firewall (firewall-cmd --reload)
 ***
 **Further DHCP Research**
+* **1) DORA**
+*  as covered in the vocab section, DORA stands for DHCP Discovery, Offer, Request, and ACK. These are the fundamental steps of DHCP, showing the transaction between a client and a server during an initial connection. On Wireshark, this can be explored by viewing the packets, and examining their source and destination IP addresses (which ones are broadcasts and why?) as well as the DHCP header. 
+* ![image](https://github.com/user-attachments/assets/d7e4c668-faec-4153-a45d-e423af793489)
+* **2) Working with UDP**
+* DHCP uses UDP as its transport model
+* UDP is connectionless - a type of data transmission in which there is no extra "checks" to establish a connection/ensure there is a working receiver. Useful for DHCP since one side of the communication is not yet configured for data transmission
+* DP also allows for broadcasts, an important part of the DHCP process
+* UDP server port: 67
+* UDP client port: 68
+*  ![image](https://github.com/user-attachments/assets/38e22548-aa28-490c-9c09-28443ebe36f2)
+* **3) DHCP is an extension of BOOTP**
+* In Wireshark, evidence of the BOOTP protocol are seen in "Message-Type" and "Bootp flags".
+* Basically, Bootp is included in DHCP for backwards compatability.
+* ![image](https://github.com/user-attachments/assets/a43d3dfe-f87d-438f-b97a-d83d3a6d894b)
+
 *** 
 
 **Troubleshooting**
@@ -46,4 +61,4 @@ In this lab, I configured a DHCP server on my network, and tested configuration 
 ***
 
 **Reflection** <br></br>
-x
+This lab was a bit trickier as syntax is very easy to get wrong and often hard to troubleshoot where exactly things went wrong. I had some prior experience with DHCP that didn't expand a lot during this lab but I was not aware of the DORA acronym so I am glad to have more experience about the DHCP process using DORA.
