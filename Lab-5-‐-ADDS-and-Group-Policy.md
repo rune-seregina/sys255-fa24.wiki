@@ -2,11 +2,11 @@
 In this lab, I practiced using Active Directory to create Organization Units (OUs), created group policies, and applied policy settings to groups/computers in my new OU. 
 ***
 **Vocab:**
-* schema:
-* OU:
-* Default Domain Policy:
-* Group Policy:
-* Authenticated Users:
+* schema: blueprint that describes and contains formal definitions of every object class and attribute that can be created in an AD forest.
+* OU: Organizational Unit- container objects in Active Directory that allows management of network resources (users, computers, and other objects)
+* Default Domain Policy: default policy automatically created, representing the default policy that is applied to all domain controllers in the container. Best practices, only use default domain policy for account, account lockout, password settings.
+* Group Policy: provides centralized, policy-based approach to system management that can be applied at different AD container levels, such as domains, sites or organizational units (OUs)
+* Authenticated Users: In Active Directory, the Authenticated Users group includes all users who have successfully logged in with a valid username and password.
 ***
 **Resources used:**
 * cyber.local architecture: basic routed network: <br></br>
