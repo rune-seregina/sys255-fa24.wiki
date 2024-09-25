@@ -32,9 +32,20 @@ In this lab, I practiced using Active Directory to create Organization Units (OU
 * ad01: rune\administrator
 * dhcp01: rune@dhcp01
 ***
+
+***
 **How to change default password policy**
-* H
+* Default Domain Policy > Edit > Computer Configuration > Policies > Windows Settings > Security Settings > Account Policies > click Password Policy.
+* Here is a link: https://support.intermedia.com/app/articles/detail/a_id/11029/~/how-do-i-change-the-default-password-policy-in-my-active-directory-to-meet
 *** 
+** Policy locations** <br></br>
+Nuking the recycle bin <br></br>
+* (In Group Policy Management Editor): User Configuration > Administrative Temp > Desktop > Remove Recycle Bin from Desktop > Enable
+Disable Last Login <br></br>
+* (In Group Policy Management Editor): Computer Configuration > Policies > Windows Settings > Security Settings > Security Options > Interactive Logon: Don't Display Last Signed in properties
+***
+**gpresult**
+***
 **Troubleshooting**
 * x
 ***
