@@ -32,8 +32,6 @@ In this lab, I practiced using Active Directory to create Organization Units (OU
 * ad01: rune\administrator
 * dhcp01: rune@dhcp01
 ***
-
-***
 **How to change default password policy**
 * Default Domain Policy > Edit > Computer Configuration > Policies > Windows Settings > Security Settings > Account Policies > click Password Policy.
 * Here is a link: https://support.intermedia.com/app/articles/detail/a_id/11029/~/how-do-i-change-the-default-password-policy-in-my-active-directory-to-meet
@@ -51,6 +49,8 @@ Disable Last Login <br></br>
 * First, I wanted to make my life easier and change the general password policy so that I could make simple passwords for alice, bob, and charlie, but even after finding where to change the policies I couldn't get it to stick :( still included where to change it in my lab journal
 * Did not figure out why but I could not get /gpresult for alice to display "sys255-desktop" as alice's group policy. I did tons and tons of tweaking on Group Policy Manager, even making a "custom-desktop1" group to see if it would work or adding alice directly to the sys255-desktop. Eventually, after many reloads and tweaking, alice showed up for both "sys255-desktop" and "Default Domain Policy", likely due to some user management error when I was troubleshooting.
 ***
-
 **Reflection** <br></br>
 ADDS is a very difficult topic for me to understand, and I appreciate the practice that I got in this lab but I'm not sure that I got much out of it in terms of my understanding of ADDS. I do understand schema and and Microsoft Active Directory tree better from this lab. It was frustrating to not know what was wrong during my troubleshooting and never quite figuring out what my issue was.
+***
+**Environment Diagram** <br></br>
+![SYS255-enviro drawio](https://github.com/user-attachments/assets/b85ecc95-2de2-49cf-ade7-fa4edd95894e)
