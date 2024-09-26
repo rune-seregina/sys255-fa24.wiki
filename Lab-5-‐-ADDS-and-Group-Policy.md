@@ -42,8 +42,11 @@ Nuking the recycle bin <br></br>
 Disable Last Login <br></br>
 * (In Group Policy Management Editor): Computer Configuration > Policies > Windows Settings > Security Settings > Security Options > Interactive Logon: Don't Display Last Signed in properties
 ***
-**gpresult**
-* displays (group) policy results for a certain system, user, etc. /r displays summary data.
+**gpresult** <br></br>
+* displays (group) policy results for a certain system, user, etc. /r displays summary data.<br></br>
+**gpupdate**<br></br>
+* update group policy settings
+* /force DO IT NOW!!!
 ***
 **Troubleshooting**
 * First, I wanted to make my life easier and change the general password policy so that I could make simple passwords for alice, bob, and charlie, but even after finding where to change the policies I couldn't get it to stick :( still included where to change it in my lab journal
