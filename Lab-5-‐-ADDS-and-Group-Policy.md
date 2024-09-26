@@ -39,11 +39,13 @@ In this lab, I practiced using Active Directory to create Organization Units (OU
 ** Policy locations** <br></br>
 Nuking the recycle bin <br></br>
 * (In Group Policy Management Editor): User Configuration > Administrative Temp > Desktop > Remove Recycle Bin from Desktop > Enable <br></br>
+
 Disable Last Login <br></br>
 * (In Group Policy Management Editor): Computer Configuration > Policies > Windows Settings > Security Settings > Security Options > Interactive Logon: Don't Display Last Signed in properties
 ***
 **gpresult** <br></br>
 * displays (group) policy results for a certain system, user, etc. /r displays summary data.<br></br>
+
 **gpupdate**<br></br>
 * update group policy settings
 * /force DO IT NOW!!!
