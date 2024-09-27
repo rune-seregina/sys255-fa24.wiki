@@ -98,7 +98,11 @@ promotion <br></br>
 * DNS > ad01-rune.rune.local > forward lookup zones > rune.local > new host (A or AAAA)
 * should already have entry for ad01-rune
 * so for fw01, enter fw01-rune with the 10.0.5.2 IP address > Update associated PTR record to match
+* DNS > ad01-rune.rune.local > reverse lookup zones > new zone > network id 10.0.5.x
+* create PTR record for fw01-rune with the ip 10.0.5.2
+* refresh view!
 
+that's probably as far as i would get in class :P
 
 
 
