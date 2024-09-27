@@ -79,6 +79,29 @@ checking my work <br></br>
 * navigate to champlain.edu from wks01
 * tracert /h 3 champlain.edu from wks01
 
+**ad01 setup**<br></br>
+* cabling: netadapter 1=sys255-lan
+* hostname: change to ad01-rune
+* invoke server manager > network options. proper addressing: IP Address:  10.0.5.5, Netmask: 255.255.255.0, Gateway 10.0.5.2, DNS 10.0.5.2
+* reboot!
+* check networking: whoami, ping google <br></br>
+
+adds <br></br>
+* server manager > add roles and features > Active Directory Domain Services > restart destination server option<br></br>
+
+promotion <br></br>
+*  Select the link to Promote this server to a domain controller. 
+* create a new forest: rune.local <br></br>
+
+**dns record** <br></br>
+* invoke dns manager (ad01/server manager/dns/ad01)
+* DNS > ad01-rune.rune.local > forward lookup zones > rune.local > new host (A or AAAA)
+* should already have entry for ad01-rune
+* so for fw01, enter fw01-rune with the 10.0.5.2 IP address > Update associated PTR record to match
+
+
+
+
 
 
 
