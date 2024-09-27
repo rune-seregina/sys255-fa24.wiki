@@ -59,3 +59,26 @@ ADDS is a very difficult topic for me to understand, and I appreciate the practi
 ***
 **Environment Diagram** <br></br>
 ![SYS255-enviro drawio](https://github.com/user-attachments/assets/b85ecc95-2de2-49cf-ade7-fa4edd95894e)
+**Initial Setup: Firewall and Windows configuration** <br></br>
+fw01:<br></br>
+* cabling - net adapter 1: sys255-wan, (create) net adapter 2: sys255-lan (check MAC addresses for cross-reference later)
+* configure em0 and em1 - em0: 10.0.17.112/24 (upward gateway: 10.0.17.2, em1: 10.0.5.2/24 <br></br>
+
+wks01:<br></br>
+* change hostname: file explorer > this pc > properties > change settings > change > "To rename this computer..." < wks01-rune
+* new local account: lusrmgr.msc > Username: rune.seregina-loc > Desc: new local admin acc > Password never expires > Double click new acc > Member of: WKS01-RUNE\Administrators > Logout/login
+* Network config: ![image](https://github.com/user-attachments/assets/7f87a4de-73ce-45d1-8bb2-46d821789d23) <br></br>
+
+fw01 gui <br></br>
+* skip over setup wizard, leave the setting checked to override the DNS server on PPP/WAN
+* System Wizard: General Information: Hostname: fw01-rune, Domain: rune.local, Primary DNS: 8.8.8.8, Secondary DNS: 1.1.1.1 <br></br>
+
+checking my work <br></br>
+* have fw01 ping champlain.edu. 
+* run whoami, hostname, ipconfig /all, and ping google.com on wks01.
+* navigate to champlain.edu from wks01
+* tracert /h 3 champlain.edu from wks01
+
+
+
+
