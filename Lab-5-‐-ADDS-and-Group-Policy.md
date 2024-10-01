@@ -13,6 +13,7 @@ In this lab, I practiced using Active Directory to create Organization Units (OU
 ![image](https://github.com/user-attachments/assets/132438ac-d50c-4038-947d-39930034ccac) <br></br>
 * Microsoft Active Directory <br></br>
 ![image](https://github.com/user-attachments/assets/98b6accd-aa93-41b4-9ab2-2cf9bb881fc4)
+* SYS Labs: https://docs.google.com/document/d/1fGtUcwb7131nRH1fk4nGSGXXOA4GkZb4n1snCJmlGeU/edit#heading=h.hy017y8xp7fo
 ***
 **IP Assignments:**
 * WAN IP (synonymous with fw interface 1/em0): 10.0.17.112/24
