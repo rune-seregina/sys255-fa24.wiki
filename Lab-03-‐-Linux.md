@@ -11,6 +11,7 @@ In this lab, I configured a RockyOS account on my network. After this, I practic
 * nmtui and local admin "wheel" tutorial: https://drive.google.com/file/d/159rkSPeDkNa1tEDCzLfifZNbSoiXVGUq/view
 * how to add A and PTR records for dhcp01-rune: https://github.com/rune-seregina/sys-255-fa24/wiki/Lab02-%E2%80%90-AD-DS-and-DNS
 * PuTTY:https://www.putty.org/
+* SYS Labs: https://docs.google.com/document/d/1fGtUcwb7131nRH1fk4nGSGXXOA4GkZb4n1snCJmlGeU/edit#heading=h.hy017y8xp7fo
 ***
 **IP Assignments:**
 * WAN IP (synonymous with fw interface 1/em0): 10.0.17.112/24
