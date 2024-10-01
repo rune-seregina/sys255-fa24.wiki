@@ -20,6 +20,7 @@ In this lab, I set up an Active Directory and a DNS for my 10.0.5.0/24 network. 
 ![image](https://github.com/user-attachments/assets/132438ac-d50c-4038-947d-39930034ccac) <br></br>
 * How to rename workstation:
 * * file explorer > this PC > Properties > Change Settings > Change > "To rename this computer..."
+* SYS Labs: https://docs.google.com/document/d/1fGtUcwb7131nRH1fk4nGSGXXOA4GkZb4n1snCJmlGeU/edit#heading=h.hy017y8xp7fo
 
 ***
 
