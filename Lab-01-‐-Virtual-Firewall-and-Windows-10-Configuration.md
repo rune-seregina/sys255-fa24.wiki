@@ -12,6 +12,7 @@ In this lab, I set up the fw01 VM as well as the wks01 VM, by including the prop
 * cyber.local architecture: basic routed network: <br></br>
 ![image](https://github.com/user-attachments/assets/132438ac-d50c-4038-947d-39930034ccac) <br></br>
 * new local admin account tutorial: https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit#heading=h.guaw6r7wcr5j
+* SYS Labs: https://docs.google.com/document/d/1fGtUcwb7131nRH1fk4nGSGXXOA4GkZb4n1snCJmlGeU/edit#heading=h.hy017y8xp7fo
 
 ***
 
