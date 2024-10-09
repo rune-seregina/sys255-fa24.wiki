@@ -38,7 +38,9 @@ x
 * netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes
 ***
 **Troubleshooting**
-* x
+* Maybe this was intentional, but FS01 did not show up in my "Networks" tab on either wks02 or ad02. However, I verified the existence of the share on FS01 by remote-connecting into it from ad02 using Powershell (Enter-PSSession -ComputerName FS01-RUNE), as shown below. Then, I tried the path "\\FS01-RUNE\Sales" to access the Share on wks02. <br></br>
+![image](https://github.com/user-attachments/assets/4576ffae-7b77-4059-a74e-561d5ab01cd3) <br></br>
+
 ***
 **Reflection** <br></br>
 x
