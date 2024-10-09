@@ -30,6 +30,13 @@ x
 * Change hostname: 2) Computer Name
 * Change Domain: 1) Domain/Work group > d for domain > type domain name (rune) > type in admin user in user\domain format (rune\rune.seregina-adm) > type in admin password
 ***
+**Add RSAT to FS01 via AD02**
+* Add Roles and Features > Select Features > Remote Server Administration Tools > Role Administration Tools > File Services Tools > File Server Resource Manager Tools
+* Add Roles and Features > Server Roles > File and Storage Services > File Server Resource Manager
+***
+**netsh**
+* netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes
+***
 **Troubleshooting**
 * x
 ***
