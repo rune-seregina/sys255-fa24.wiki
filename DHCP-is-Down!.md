@@ -1,9 +1,6 @@
 **Objective** <br></br>
 In this lab, I resolved a help ticket in which my DHCP server went down and I had to configure my FS01 machine to act as DHCP to provide the same services in the same format as my initial DHCP server.
 ***
-**Vocab:**
-* x
-***
 **Resources used:**
 * My Network Diagram (Last Update: Lab 05): 
 ![image](https://github.com/user-attachments/assets/e25a46f8-2595-4832-b058-c2e6fa49fbbd)
