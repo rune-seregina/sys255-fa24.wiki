@@ -45,8 +45,17 @@ In this lab, I resolved a help ticket in which my DHCP server went down and I ha
 * Run command: Add-DhcpServerInDc -DnsName FS01-RUNE.rune.local IPAddress 10.0.5.8 (in this case, its already authorized)
 * Double-check, run command: Get-DhcpServerInDc
 * ![{EEB36135-4C16-4238-8C08-CCFA1BA95609}](https://github.com/user-attachments/assets/94e03f7e-e3c1-4655-804f-cab5c60eced0)
-
+**Configure scope**
+* Server Manager > DHCP > FS01-RUNE > Right Click > DHCP Manager > FS01-RUNE.rune.local > IPv4 > New Scope
+* Enter name, Start IP address, End IP address, Subnet Mask, lease time, Configure default gateway and DNS server, Active Scope!!!
+* on WKS02, run ipconfig /release, run ipconfig /renew and ipconfig /all. make sure everything is correct (IP address, DHCP server, DNS server, Default gateway)
+* ![{D8FDE2C4-0B7F-40C8-9685-2B855970C040}](https://github.com/user-attachments/assets/0325b2d9-c54c-4160-84bc-ff931a898d0f)
+* On DHCP Manager, check for address leases under the created scope to check for wks02
+***
 **Troubleshooting**
-* x
+* Had trouble running the "Add-DhcpServerInDc -DnsName FS01-RUNE.rune.local IPAddress 10.0.5.8" command, as FS01 was being super finicky. Eventually I was able to figure out that I could do it on AD01 but only if I ran PowerShell as Administrator.
+* At first, Default Gateway wasn't configured correctly for wks02. Realized I had not hit the "Add" button so I remade my scope correctly.
+* ![{B7792B7E-4041-48E1-BB36-6074A3BFA791}](https://github.com/user-attachments/assets/49ce635f-98ad-49fa-8381-4abfaceae377) < ADD!!!!
+
 **Reflection** <br></br>
-x 
+This was definitely one of the harder assignments, it almost felt like a full lab on its own. It made me build upon my preexisting knowledge of configuring DHCP but in a completely new way that made me do a lot of research and trial and error before finding the solution.
