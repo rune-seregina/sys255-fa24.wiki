@@ -35,7 +35,7 @@ Using prior knowledge about Linux, I configured a new Rocky Linux VM on my envir
 * PermitRootLogin yes > no
 * systemctl restart sshd
 ***
-**Configuring httpd/php**
+### **Configuring httpd/php**
 * yum install -y dhcpd
 * firewall-cmd --add-service=http --permanent
 * firewall-cmd --add-service=https --permanent
@@ -46,6 +46,7 @@ Using prior knowledge about Linux, I configured a new Rocky Linux VM on my envir
 * vi index.html
 * Welcome to the web01-rune web server!
 * dnf install php
+* systemctl restart httpd
 * cd /var/www/html
 * vi index.php
 * basic php script:
@@ -56,12 +57,15 @@ for ($x=1; $x <= 10; $x++) <br></br>
 echo "X is now: $x</ br>"; <br></br>
 } <br></br>
 ?> <br></br>
-
 ***
-
+### **Using RealMD**
+* RealMD cheatsheet:https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/windows_integration_guide/cmd-realmd
+* Yum Install realmd samba samba-common oddjob oddjob-mkhomedir sssd
+* realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local
+* realm list
 ***
 **Troubleshooting**
-* x
+* No troubleshooting here!
 ***
 **Reflection** <br></br>
-x
+This lab was helpful in gaining confidence navigating Linux in terms of configuration and web hosting. The introduction of tools such as realmd and php will likely be helpful in the future.
