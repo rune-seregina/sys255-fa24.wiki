@@ -1,7 +1,10 @@
 **Objective** <br></br>
 Using prior knowledge about Linux, I configured a new Rocky Linux VM on my environment. The role of this machine is a web server, so I configured a basic web page to be able to be accessed via hostname. I also used RealMD to add a Linux Machine to my Windows Active Directory environment.<br></br>
+
 **Vocab:**
-* x
+* Apache: a free, open-source HTTP web server
+* PHP: Hypertext Pre-Processer, scripting language for dynamic webpage content
+* RealMD: provides Active Directory for Linux
 ***
 **Resources used:**
 * My Network Diagram (Last Update: Lab 05): 
