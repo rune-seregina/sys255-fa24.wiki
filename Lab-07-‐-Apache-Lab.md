@@ -1,5 +1,5 @@
 **Objective** <br></br>
-Using prior knowledge about Linux, I configured a new Rocky Linux VM on my environment. The role of this machine is a web server, so I configured a basic web page to be able to be accessed via hostname. I also used RealMD to add a Linux Machine to my Windows Active Directory environment.
+Using prior knowledge about Linux, I configured a new Rocky Linux VM on my environment. The role of this machine is a web server, so I configured a basic web page to be able to be accessed via hostname. I also used RealMD to add a Linux Machine to my Windows Active Directory environment.<br></br>
 **Vocab:**
 * x
 ***
@@ -42,6 +42,20 @@ Using prior knowledge about Linux, I configured a new Rocky Linux VM on my envir
 * firewall-cmd --reload
 * systemctl enable httpd
 * systemctl start httpd
+* cd /var/www/html
+* vi index.html
+* Welcome to the web01-rune web server!
+* dnf install php
+* cd /var/www/html
+* vi index.php
+* basic php script:
+* < ?php
+echo "HELLO SYS255</ br>"; <br></br>
+for ($x=1; $x <= 10; $x++) <br></br>
+{ <br></br>
+echo "X is now: $x</ br>"; <br></br>
+} <br></br>
+?> <br></br>
 
 ***
 
