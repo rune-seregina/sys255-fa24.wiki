@@ -2,14 +2,15 @@
 In this lab, I set out to gain familiarity with bash, which uses scripts to perform tasks. This included making a pingsweeper script to ping a range of IP addresses, an nslookup script to perform nslookup on a range of IPs within my network, and a nmap script to perform an nmap scan on a specified network. <br></br>
 
 **Vocab:**
-* Bash: 
-* Environment Variables:
-* Path Environment Variable:
-* Shebang:
-* Awk:
-* Tree/Brace Expansion
-* Input Parameters:
-* Nmap: 
+* Bash: Bourne-Again SHell, a CLI shell (user interface for accessing utilities of the OS) program/command language used by Linux for system administration, software development, or network engineering. It works by allowing users to write commands in a plain-text file that can be run as scripts by Bash. 
+* Variables: are assigned values in programming languages. In Bash, variables are denoted by a $ placed before the variable name.
+* Environment Variables: every time a new session starts, an OS will keep track variables defining system properties tied to that session, aka an environment. These environment variables are special variables that contain information about the current login session and are usually set by default during installation/user creation.
+* Path Environment Variable: $PATH, tells a system where to look for executable files from the command line.
+* Shebang: #!, the bash interpreter, telling the system which interpreter to use to parse the rest of the file. Using shebang means bash is no executable using ./(script_name), since we've already specified the use of bash: "#!/bin/bash"
+* Awk: another Linux scripting language, for writing small programs to define and search for strings/patterns of text.
+* Brace Expansion: a parameter expansion allowing users to specify multiple similar string parameters without typing them out individually.
+* Input Parameters: aka Command Line Arguments. Positional parameters allow users to create a sort of "placeholder" parameter, ranging from $0-$9 in a single script. These parameters are supplied in the CLI during execution of the bash script instead of being placed directly in the script.
+* Nmap: a Linux CLI tool for networking scanning.
 ***
 **Resources used:**
 * My Network Diagram (Last Update: Lab 05): 
@@ -42,22 +43,23 @@ In this lab, I set out to gain familiarity with bash, which uses scripts to perf
 ***
 * **$PATH Variable**
 * ![image](https://github.com/user-attachments/assets/2fbabc61-8df6-4b31-8144-69b2f9341b52)
-* some info
+* $PATH contains a string of directories seperated by ":", and allows any executable files within the specified directories to be run without listing the full path to those executables. What this means for the OS is that anytime a command is types in the CLI without a specified path, the OS searches for an executable with that name using $PATH. It starts from the beginning of the PATH, and once it finds an executable with a matching name, it executes that file.
 ***
 **env**
 * ![image](https://github.com/user-attachments/assets/f46cc962-1636-4b85-b7e1-b2826730562d)
-* some info
+* All environment variables, both the names and the current values for the log-in session.
 ***
 **info.sh**
 * ![image](https://github.com/user-attachments/assets/62b53843-24bb-4bea-8162-e9e38d240ec3)
 * ![image](https://github.com/user-attachments/assets/82d4738e-1ac9-4c58-98cd-94cf01536674)
-* explanation:
+* Explanation: Using environment variables, I created a very basic Bash script to display some text, as well as some information including the Kernel Version, Linux Versions, and Currently Logged in Users.
+* Kernel Version / command: uname -a display the name of the operating system (-a to print all information) / related env variables: SYSV3, sometimes LC_CTYPE, LC_MESSAGES, and NLSPATH.
 ***
 **awk**
 * ![image](https://github.com/user-attachments/assets/b88220ec-e18f-4f31-989e-7668ba5f1a93)
 * explanation
 * ![image](https://github.com/user-attachments/assets/4b437f1a-8b10-418a-a51b-cec7efe362c5)
-* explanation
+* Explanation
 ***
 **tree**
 * ![image](https://github.com/user-attachments/assets/4dcb0726-57d4-42ec-9636-285d4fb5ebaa)
