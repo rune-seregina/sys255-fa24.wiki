@@ -1,8 +1,11 @@
 **Objective** <br></br>
-x <br></br>
+To add onto my practice Bash scripting, I aimed to gain familiarity with the Windows scripting language, PowerShell, to augment my system administration skills. Using PowerShell, I created and executed some simple scripts with parameters, and practiced executing remote PowerShell commands. <br></br>
 
 **Vocab:**
-* x
+* Alias: 
+* Cmdlet:
+* Array
+* Split
 ***
 **Resources used:**
 * My Network Diagram (Last Update: Lab 05): 
@@ -18,7 +21,7 @@ x <br></br>
 * ad02-rune ip: 10.0.5.6/24
 * dhcp02-rune ip: 10.0.5.4/24
 * fs01-rune ip: 10.0.5.8/24
-* web01-rune ip: 10.0.5.10/24
+* blog01-rune ip: 10.0.5.22/24
 ***
 **Accounts:**
 * ad02-rune: rune\Administrator (password A)
@@ -30,8 +33,23 @@ x <br></br>
 * fs01-rune: Administrator (password B)
 * web01-rune: rune (password A)
 ***
+**PowerShell Commands**
+* Write-Host
+* Get-Content
+* Set-Alias
+* * -Name
+* * -Value
+* Set-ExecutionPolicy
+* * -Scope
+* Resolve-DnsName
+* Select-Object
+* Get-ADComputer
+* Enter-PSSession
+* * -ComputerName
+* * -ScriptBlock
+***
 **Troubleshooting**
-* x
+* No troubleshooting here!
 ***
 **Reflection** <br></br>
 x
