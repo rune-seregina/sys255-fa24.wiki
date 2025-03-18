@@ -19,5 +19,5 @@ Students learn how to deploy, administer, and troubleshoot common operating syst
 [Lab 07 ‐ Apache Lab](https://github.com/rune-seregina/sys-255-fa24/wiki/Lab-07-%E2%80%90-Apache-Lab) <br></br>
 [Lab 08 ‐ Bash Scripting](https://github.com/rune-seregina/sys-255-fa24/wiki/Lab-08-%E2%80%90-Bash-Scripting) <br></br>
 [Lab 09 ‐ Powershell Scripting](https://github.com/rune-seregina/sys-255-fa24/wiki/Lab-09-%E2%80%90-Powershell-Scripting) <br></br>
-[Post Lab Reset](https://github.com/rune-seregina/sys-255-fa24/wiki/Post-Lab-Reset)
-[Final Project - AWS and MediaWiki Web Hosting](https://github.com/rune-seregina/sys255-fa24/wiki/Final-Project-%E2%80%90-AWS-and-MediaWiki)
+[Post Lab Reset](https://github.com/rune-seregina/sys-255-fa24/wiki/Post-Lab-Reset)<br></br>
+[Final Project - AWS and MediaWiki Web Hosting](https://github.com/rune-seregina/sys255-fa24/wiki/Final-Project-%E2%80%90-AWS-and-MediaWiki)<br></br>
